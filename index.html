@@ -1,0 +1,906 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Future Generation School | International Education</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-fixed-dim": "#89ceff",
+            "surface-container-highest": "#e0e3e5",
+            "error-container": "#ffdad6",
+            "surface-container-low": "#f2f4f6",
+            "surface-tint": "#4059aa",
+            "on-tertiary-fixed-variant": "#783200",
+            "tertiary-container": "#6e2d00",
+            "tertiary-fixed-dim": "#ffb690",
+            "tertiary-fixed": "#ffdbca",
+            "on-error": "#ffffff",
+            "on-primary-container": "#90a8ff",
+            "on-primary": "#ffffff",
+            "on-tertiary-container": "#ff8f4f",
+            "surface-variant": "#e0e3e5",
+            "on-secondary-fixed-variant": "#004c6e",
+            "surface-container": "#eceef0",
+            "secondary": "#006591",
+            "secondary-container": "#39b8fd",
+            "on-primary-fixed": "#00164e",
+            "surface-container-high": "#e6e8ea",
+            "on-surface": "#191c1e",
+            "secondary-fixed": "#c9e6ff",
+            "on-secondary-fixed": "#001e2f",
+            "on-tertiary-fixed": "#341100",
+            "on-background": "#191c1e",
+            "inverse-surface": "#2d3133",
+            "surface": "#f7f9fb",
+            "on-error-container": "#93000a",
+            "on-secondary": "#ffffff",
+            "tertiary": "#4b1c00",
+            "inverse-on-surface": "#eff1f3",
+            "inverse-primary": "#b6c4ff",
+            "outline-variant": "#c5c5d3",
+            "background": "#f7f9fb",
+            "outline": "#757682",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed": "#dce1ff",
+            "on-tertiary": "#ffffff",
+            "primary-container": "#1e3a8a",
+            "error": "#ba1a1a",
+            "on-surface-variant": "#444651",
+            "surface-dim": "#d8dadc",
+            "primary": "#00236f",
+            "surface-bright": "#f7f9fb",
+            "primary-fixed-dim": "#b6c4ff",
+            "on-secondary-container": "#004666",
+            "on-primary-fixed-variant": "#264191"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "display-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Inter"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Inter"],
+            "display-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Inter"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Inter"],
+            "title-md": ["Inter"]
+          },
+          "fontSize": {
+            "display-lg-mobile": ["36px", { "lineHeight": "44px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["22px", { "lineHeight": "30px", "fontWeight": "600" }],
+            "title-lg": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "500" }],
+            "headline-md": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["18px", { "lineHeight": "28px", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-md": ["16px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "title-md": ["16px", { "lineHeight": "24px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    .ambient-shadow {
+      box-shadow: 0 10px 30px -5px rgba(15, 23, 42, 0.06);
+    }
+    .ambient-shadow-hover:hover {
+      box-shadow: 0 20px 36px -8px rgba(15, 23, 42, 0.12);
+    }
+    .glass-panel {
+      background: rgba(255, 255, 255, 0.82);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body-md text-body-md antialiased selection:bg-secondary-fixed selection:text-on-secondary-fixed">
+<!-- 1. TopNavBar -->
+<header class="sticky top-0 z-50 w-full bg-surface/80 dark:bg-inverse-surface/80 backdrop-blur-md shadow-sm dark:shadow-none">
+<div class="w-full max-w-7xl mx-auto px-6 md:px-12 py-4 flex items-center justify-between">
+<a class="flex items-center gap-3 group" href="#hero">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shadow-sm group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-primary dark:text-inverse-primary tracking-tight">Future Generation School</span>
+</a>
+<nav class="hidden lg:flex items-center gap-7">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#about">About</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#academics">Academics</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#admissions">Admissions</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#activities">Campus Life</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#news">News</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+<div class="hidden md:flex items-center gap-3">
+<a class="px-4 py-2 rounded-lg bg-surface-container-lowest text-primary-container border border-outline-variant font-label-lg text-label-lg hover:bg-surface-container-low transition-all duration-200 active:scale-95" href="#portal">Portal</a>
+<a class="px-5 py-2.5 rounded-lg bg-on-tertiary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all duration-200 active:scale-95" href="#admissions">Apply Now</a>
+</div>
+<button aria-label="Toggle Menu" class="lg:hidden p-2 rounded-lg text-on-surface hover:bg-surface-container-low" id="mobile-menu-btn">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Menu -->
+<div class="hidden lg:hidden px-6 pb-6 pt-2 bg-surface-container-lowest shadow-md" id="mobile-menu">
+<div class="flex flex-col gap-3">
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#about">About</a>
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#academics">Academics</a>
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#admissions">Admissions</a>
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#activities">Campus Life</a>
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#news">News</a>
+<a class="py-2 font-body-md text-body-md text-on-surface-variant hover:text-primary" href="#contact">Contact</a>
+<div class="flex gap-3 pt-2">
+<a class="flex-1 text-center py-2.5 rounded-lg bg-surface-container-low text-primary-container font-label-lg text-label-lg" href="#portal">Portal</a>
+<a class="flex-1 text-center py-2.5 rounded-lg bg-on-tertiary-container text-on-primary font-label-lg text-label-lg" href="#admissions">Apply Now</a>
+</div>
+</div>
+</div>
+</header>
+<main>
+<!-- 1. Hero Section -->
+<section class="relative overflow-hidden" id="hero">
+<div class="relative min-h-[620px] lg:min-h-[680px] flex items-center">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="A sprawling modern international school campus with contemporary glass and white architectural buildings, lush green courtyards, and students walking together under bright morning sunlight. The aesthetic is crisp, optimistic, and forward-looking with a clean corporate-modern light-mode palette of royal blue, sky blue, and pristine white." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhwXlj4c4K5C025QdeqU7Zj6E0D_-Rh8BZv_W4f4x2Pe8_2O8n7HcGCHHvx1yHpRN2NjZdazdTwBLiN_tKMuOJp9DI_WY8cJOG1-deSXTkxk6MKq9bX8LDSXdesQ4FUR4xQzO5SuJ1oBkEI6UPJo14zkshle5z1LT8-1v7jnxrdAU1wfjwr34cjTB4pfisV3fh5WBEfqiTuJIVufuZu99WbXeQWkIb-_vPgG0FfUw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary/90 via-primary-container/80 to-primary/40"></div>
+<div class="relative z-10 w-full max-w-7xl mx-auto px-6 md:px-12 py-20 lg:py-28">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-surface-container-lowest/20 backdrop-blur-md border border-surface-container-lowest/30 text-on-primary mb-6">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-sm text-label-sm">IB World School &amp; STEM Accredited</span>
+</div>
+<h1 class="font-display-lg-mobile md:font-display-lg text-display-lg-mobile md:text-display-lg text-on-primary mb-6">
+              Building Bright Minds, Creating Brighter Futures.
+            </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed mb-8 max-w-2xl">
+              Empowering global citizens through academic excellence, innovative STEM &amp; arts inquiry, and compassionate character development in a welcoming international community.
+            </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="px-7 py-3.5 rounded-lg bg-on-tertiary-container text-on-primary font-label-lg text-label-lg shadow-lg hover:opacity-95 transition-all duration-200 active:scale-95 inline-flex items-center gap-2" href="#admissions">
+<span>Apply Now</span>
+<span class="material-symbols-outlined text-base">arrow_forward</span>
+</a>
+<a class="px-7 py-3.5 rounded-lg bg-surface-container-lowest/20 backdrop-blur-md border border-surface-container-lowest/40 text-on-primary font-label-lg text-label-lg hover:bg-surface-container-lowest/30 transition-all duration-200 active:scale-95" href="#about">
+                Explore School
+              </a>
+</div>
+</div>
+</div>
+</div>
+<!-- Floating Glassmorphic Quick-Stats Bar -->
+<div class="relative z-20 max-w-7xl mx-auto px-6 md:px-12 -mt-12 mb-12">
+<div class="glass-panel rounded-xl border border-surface-container-lowest/60 ambient-shadow p-6 md:p-8 grid grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">workspace_premium</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">98%</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">University Placement</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-on-primary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">15:1</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Student-Teacher Ratio</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">public</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">40+</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Nationalities Represented</div>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-on-secondary-fixed-variant flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined">verified</span>
+</div>
+<div>
+<div class="font-headline-md text-headline-md text-primary">IB &amp; STEM</div>
+<div class="font-label-sm text-label-sm text-on-surface-variant">Globally Accredited</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 2. About Our School -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 md:px-12" id="about">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center mb-16">
+<div class="lg:col-span-6">
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">About Our School</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-5">
+            Where Curiosity Meets Global Excellence
+          </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-6">
+            At Future Generation School, our educational philosophy blends rigorous international academics with hands-on inquiry, multilingual fluency, and ethical leadership.
+          </p>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Every student is known, supported, and challenged to discover their unique strengths—preparing them not just for top universities, but for meaningful lives in an interconnected world.
+          </p>
+</div>
+<!-- Principal's Welcome Card -->
+<div class="lg:col-span-6">
+<div class="bg-surface-container-lowest rounded-xl p-8 ambient-shadow border border-surface-container">
+<div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 mb-6">
+<img class="w-20 h-20 rounded-full object-cover ring-4 ring-primary-fixed shrink-0" data-alt="A warm, confident portrait of an experienced female international school principal in smart navy business attire, standing in a bright, modern sunlit school library. High-key natural lighting, crisp white and royal blue tones, professional and welcoming expression." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDmo_F887SwaJvWD_hBTnFAgOnV73hC1cl0ffN8S2gp83q27FAubMrSAhVuovTgmQk9yomZQq_-QHpceNInitagMulonXefT9CosKvdVvy7MN2caIOLDhJy5ApwrTambsV89QIXN56xkUa37PvmyS36aYwF0r_Zq9o52VVZmJm9rcgKkU-FBwcGcB5OXqhvE_Xjxf7zE6p4u-0u_YHUbB16pOUCmVZToyIUm4yPOgw"/>
+<div>
+<h3 class="font-title-lg text-title-lg text-primary">Dr. Elena Vance</h3>
+<p class="font-label-sm text-label-sm text-secondary">Principal, Future Generation School</p>
+</div>
+</div>
+<blockquote class="font-body-lg text-body-lg text-on-surface italic mb-6">
+              "Education is not merely the acquisition of facts, but the awakening of a lifelong passion to question, create, and serve humanity with integrity."
+            </blockquote>
+<div class="flex items-center justify-between pt-4 border-t border-surface-container">
+<span class="font-title-md text-title-md text-primary-container">Dr. Elena Vance, Ed.D.</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Office of the Principal</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Mission, Vision, Core Values -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest rounded-xl p-8 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 rounded-xl bg-primary-fixed text-primary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined">flag</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Our Mission</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            To nurture intellectually curious, compassionate, and resilient learners through innovative teaching and a diverse global community.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 rounded-xl bg-secondary-fixed text-secondary flex items-center justify-center mb-5">
+<span class="material-symbols-outlined">visibility</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Our Vision</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            To be a premier international learning hub where future leaders are inspired to shape a sustainable, equitable, and innovative world.
+          </p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-8 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1">
+<div class="w-12 h-12 rounded-xl bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center mb-5">
+<span class="material-symbols-outlined">favorite</span>
+</div>
+<h3 class="font-headline-sm text-headline-sm text-primary mb-3">Core Values</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Integrity, Global Citizenship, Academic Rigor, Creativity, and Inclusivity guide every classroom interaction and school tradition.
+          </p>
+</div>
+</div>
+</section>
+<!-- 3. Academic Programs -->
+<section class="py-16 lg:py-24 bg-surface-container-low" id="academics">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">Academic Pathways</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+            Continuum of Learning
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Five tailored stages designed to support intellectual, social, and emotional growth from early childhood through university preparation.
+          </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+<!-- 1. Preschool -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">child_care</span>
+</div>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mb-3">Ages 3–5</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Preschool</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Play-based inquiry, early literacy, sensory exploration, and joyful socialization.</p>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#admissions">
+<span>Learn more</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<!-- 2. Primary School -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-secondary-fixed text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">menu_book</span>
+</div>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mb-3">Grades 1–5</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Primary School</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Foundational numeracy, bilingual fluency, and transdisciplinary project learning.</p>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#admissions">
+<span>Learn more</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<!-- 3. Middle School -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">science</span>
+</div>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mb-3">Grades 6–8</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Middle School</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Critical thinking, STEM labs, debate, and collaborative leadership skills.</p>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#admissions">
+<span>Learn more</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<!-- 4. Secondary School -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-secondary-fixed text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">biotech</span>
+</div>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mb-3">Grades 9–10</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Secondary School</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">IGCSE &amp; Pre-IB pathways with specialized humanities, sciences, and arts.</p>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#admissions">
+<span>Learn more</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+<!-- 5. Higher Secondary -->
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 flex flex-col justify-between">
+<div>
+<div class="w-11 h-11 rounded-lg bg-primary-container text-on-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">school</span>
+</div>
+<span class="inline-block px-2.5 py-0.5 rounded-full bg-surface-container-low text-on-surface-variant font-label-sm text-label-sm mb-3">Grades 11–12</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Higher Secondary</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">IB Diploma &amp; AP tracks with dedicated global university counseling.</p>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#admissions">
+<span>Learn more</span>
+<span class="material-symbols-outlined text-sm">chevron_right</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Modern Facilities -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 md:px-12" id="facilities">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">Campus Infrastructure</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            Modern Facilities
+          </h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Purpose-built spaces engineered for safety, sustainability, and next-generation learning.
+        </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<!-- 1. Smart Digital Classrooms -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, futuristic smart classroom with interactive digital whiteboards, ergonomic white and royal blue desks, and natural daylight streaming through large windows. Clean minimalist international school aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYThkMzFW9CD8BXWkQ4r32aTFOFz3cvXh7ehJs3MxGPB6poFYcZo1trl43CK1pRlPsaiOatQmT8Kv5xMsJnu-Z2N2RKCgpCHbs5XPOk8w_pvWlI-lB43fBl6ebZfvTk379q51IM5ToDWiXxR228U9RKAeq359oi-UXjjBIRMeHDF8P5BxUXj4D_bEw3EGTtC7F3bFezqS65oSc-Dki2iLjehCQuKAbiQwRVwPhRds"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">cast_for_education</span>
+<h3 class="font-title-md text-title-md text-primary">Smart Digital Classrooms</h3>
+</div>
+</div>
+<!-- 2. Science Laboratories -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern international school chemistry and biology laboratory with sleek white lab benches, glass beakers, microscopes, and soft sky blue accent lighting. Crisp, clean, and safe academic environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC1VuRn1ekQhvBoep5qL4X5OSX12elnWV3aPgEE8mxxjgGS2nb_YDk9w_-plVGKSnRoAN0jxDjV4hK1jpKgVVvGze4fK3EXtsH2K3nH3k0Audbom6OQX5sM_PXaNnqnv0sxUJ77kh3vx-dv0MJSUgAVGFr5m3rhnzSrLIB_BVo3RVLiEbWfJLX_btpvMieUrlCPOIzyyPiKM1p0irQCQMhaITuG4rXOjR-oRFP33I4"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">science</span>
+<h3 class="font-title-md text-title-md text-primary">Science Laboratories</h3>
+</div>
+</div>
+<!-- 3. Computer Labs -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A sleek robotics and computer science lab featuring rows of modern workstations, coding screens, and 3D printers in a bright white and royal blue interior. Modern technology-forward educational aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-xwYxvWVWYxzFoC5irlDBWdE-SEQVF6v6NQyyroCVPbHNajMIeOxZzXvLMyK36bLcTGKdExHEQaQELX312u37Lfqmxhcdivq0UdXmalf1DP58ddpDonudR4q2aCcSN1QwKzYmTv5X0ycR3uAij0qaudQECnqnZJDES8jw9xGEOd92B6hVDmini7NivuwW-BXmj67EgFLXMcr1wckoSeLdEzupXnJlrvTa_cNWP_c"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">computer</span>
+<h3 class="font-title-md text-title-md text-primary">Computer Labs</h3>
+</div>
+</div>
+<!-- 4. Modern Library -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An airy, two-story international school library with floor-to-ceiling bookshelves, cozy reading pods, and warm natural sunlight. Minimalist architecture in crisp white, light oak, and royal blue accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC-_F_HYm9fUKDqAw4fRnuemDKCxyymROZ_VH5BA97dm1nltAxsanP5hSMqaXe7c1Da1HNc39ncTfokSvPvIkWofBOMsEjadjt2FS6pRo19W3X0rf8x6WU7j6lBO3Jzm5dtTmOIMUKA-LeIoAhH8pmpxSMB50LlhUuist9xWihUaY_8h8AnEdhmdJilCEMJIN7GjHNFH3dOwUmnLzQbiJPzl4OHI15yELKAFW_1K8c"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">local_library</span>
+<h3 class="font-title-md text-title-md text-primary">Modern Library</h3>
+</div>
+</div>
+<!-- 5. Sports Ground -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="An expansive, manicured green athletics field and running track at an international school campus under a clear sky. Clean, vibrant, and energetic outdoor sports facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGYLAQ3Ho1LkP0q2o_Vmf6MOOTrtAUO8jnOlEWTA3F375jb4OhQAZ7LmZYP5crTMC-QfO6NPJQ1nx3l41wsY35-McFndZlxQosNwPfxK8jmixya5pQ2gt8NZHRVgb5ZNAKLzsbfCcl0iHJafNyAa8StSmR1WHwqOA_EWaLhKI8F8wdFDqFG7InJEu9hvOZG_CUep0f5YY0IL3NqCl6zFqbm3ddTkkCBFYKFffPd4Y"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">sports_soccer</span>
+<h3 class="font-title-md text-title-md text-primary">Sports Ground</h3>
+</div>
+</div>
+<!-- 6. School Cafeteria -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A bright, hygienic modern school dining hall with clean white tables, healthy international food stations, and warm pendant lighting. Welcoming and contemporary campus atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAIpuJEDFlgiS9Jj8Jbt4E6DdLzkgaxGcnEspsakeRDtjnBWLAzCf5LlxRO4WgD9MPPEdSIWp3kI2l3WLhXEJ-00sGHvr_qShlUccZeCVaLbsanAaBBoD9FI9eI_8R8yinBXBx4LlfKdpet89W4ed0khCmBsZvVDppuQkwhXEvWLZQkgKAG29hd82MOKc5JYLoxnknZ33iMa_WzfrcedKTnbRsxN4PKt77RFkKn8Eo"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">restaurant</span>
+<h3 class="font-title-md text-title-md text-primary">School Cafeteria</h3>
+</div>
+</div>
+<!-- 7. Transportation -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A fleet of clean, modern GPS-tracked school buses parked neatly outside a contemporary international school entrance in morning sunlight. Safe, reliable, and professional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBjV6kMlCzNcPg3LAmf-5LGda6r-Lb0uPNxuzOj15LrK_OecAM3JGp3nlazcy-SacTFTKZlne-H--H-xUk8WoytX1F2vmJLE5ju_HAZ4PWzqYI4lEaRYqlSqgbsLprxLIeG74Wr0Qx6VT0RtnthwafIRrAA1sTiWpxWnOTpf6rIHWb_aqzOfZwWHFBHyQvnveD8m4zajO0cEn6m30-SwYEf8N69Jpjcs9PeXH8__LM"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">directions_bus</span>
+<h3 class="font-title-md text-title-md text-primary">Transportation</h3>
+</div>
+</div>
+<!-- 8. Security System -->
+<div class="group bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow ambient-shadow-hover transition-all duration-300">
+<div class="h-44 overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A modern, welcoming international school reception and smart ID access gate with clean glass architecture and bright lighting, symbolizing campus safety and peace of mind." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCrIYVIRFhw_aIxXVDjftc-CBjLZcfCDVb48zX5KRrEzxq3oJw-_TTCQacFd958t7KzSGiVUcP5prUWO9lo5oow6e5cnz2NVcMWWdBKRpXUk5QeRMJj6MHri922WKaH3XTlc1Wq_n98tS2DKZfux6f8zAykBY1lBLcH1Loco1d6g5ZVkE51vlLWyCjD4v676Mq2pOkWUuWwfeKBZJxs6nlqttVws8ZVPA00i-CUTDE"/>
+</div>
+<div class="p-5 flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary">shield_person</span>
+<h3 class="font-title-md text-title-md text-primary">Security System</h3>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Our Expert Teachers -->
+<section class="py-16 lg:py-24 bg-surface-container-low" id="faculty">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">World-Class Faculty</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+            Our Expert Teachers
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Dedicated international educators holding advanced degrees and IB/STEM certifications.
+          </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 text-center">
+<div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 ring-4 ring-secondary-fixed group-hover:ring-primary-container transition-all">
+<img class="w-full h-full object-cover" data-alt="Portrait of a friendly male physics teacher in his 30s wearing glasses and a crisp blue shirt in a bright modern classroom. High-key natural lighting, approachable and scholarly." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKwOCO_EQLseP32a6mf9nK_Bugo6JzBdrakILYt8UNeNXfxn3IeTL5HlGukCe6mKKo2k-x0i1b5v3_c0x1f_wPWwlWD3jcypBpzKewWIuizfXwiwuQGau2zK4jAr2h-vg7f54FRFHixWr5wKem4YJ9xTNCMXV_ewkOR6vF9EokWPNJjplXuEUTEPxLxrbP4nFfKaaDRz911fzZe5l_i6hzTL7guFPwq4BncjXkIS4"/>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Dr. Marcus Chen</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-1">Head of Sciences</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">Ph.D. in Applied Physics</p>
+</div>
+<div class="group bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 text-center">
+<div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 ring-4 ring-secondary-fixed group-hover:ring-primary-container transition-all">
+<img class="w-full h-full object-cover" data-alt="Portrait of a warm female literature and humanities educator in her 30s smiling in a sunlit international school library. Crisp white and royal blue aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLStS0iVTH9KY6_8n2NlKax3P9ekJKawG2W7ACA2CGI_smBxsKuvZpHMmOUj51pkzw5szIU9wy9w5xGmksGRWFcgp4uTHe5TGdPZTADP0zyFMnw3Y658LMQiq3xZZ4eXc3I0LZieBTfwVaplQOMYVE8hCXPNqx7RG1FqtM3VBZ9WXTW9YozE9AqVMKSXEIYUO0qfa2Dq4kkAgBDCJzksBgZe1AhC13dZLlFBFcDys"/>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Sarah Al-Mansoor</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-1">IB English &amp; Literature</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">M.Ed. Curriculum &amp; Instruction</p>
+</div>
+<div class="group bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 text-center">
+<div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 ring-4 ring-secondary-fixed group-hover:ring-primary-container transition-all">
+<img class="w-full h-full object-cover" data-alt="Portrait of an energetic male computer science and robotics teacher in smart casual attire inside a modern STEM lab. Bright, clean, optimistic lighting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBn5EhNgZhi6qdUBxm_GhrGeGvLBRgClMbbFbgZ9pvIu8BekmitDx2vjmtP7vxidLzlWjZaa6t4lr2W7Ho_ff1rq9v7xBJPYja5Oc3rWtaAWg0sQzG2CzYFUVi6JkGwVz-3EwZWfB4708mrKHNtLKyd6p0conQlibqd_8nXG9EGUcfDRf8YOnCf2NCHdrLAv7Dfi2frQxhSr21EpqvALgiIDstaeoJxTQ-A9BXgtag"/>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">David Lindqvist</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-1">Computer Science &amp; AI</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">M.Sc. Software Engineering</p>
+</div>
+<div class="group bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 hover:-translate-y-1.5 text-center">
+<div class="w-28 h-28 mx-auto rounded-full overflow-hidden mb-5 ring-4 ring-secondary-fixed group-hover:ring-primary-container transition-all">
+<img class="w-full h-full object-cover" data-alt="Portrait of a creative female visual arts and design teacher smiling in a bright art studio with white walls and natural daylight. Modern international school aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAaIGgFJdYK3mY4mzi1yOwgw3HLn3I5JYV7-cByHlEplpkiBljTVO2yFhB-1CHt_Bvz1y_zGxXBcEDbC7Vzen2pKJJaA11HqTqlT9ni2BE3aw07jpsUv0DsdLkxlF2WLZKsL80TmvAhc1MCTXucYzkp-jFC82gWz3n24W0mZsjE2VQ2QxsxapyfZYfFFXrf4hSm_2h6WgP2JR7HlTmZAsfikL698dO-fvLhLnhoFh0"/>
+</div>
+<h3 class="font-title-lg text-title-lg text-primary">Claire Moreau</h3>
+<p class="font-label-lg text-label-lg text-secondary mb-1">Fine Arts &amp; Design</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">M.F.A. Visual Arts</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Student Activities -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 md:px-12" id="activities">
+<div class="text-center max-w-2xl mx-auto mb-14">
+<span class="inline-block px-3.5 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-4">Beyond the Classroom</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-4">
+          Student Life &amp; Activities
+        </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Holistic co-curricular programs that build teamwork, creativity, and global awareness.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-5">
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow hover:-translate-y-1 transition-all duration-300">
+<div class="w-11 h-11 rounded-lg bg-secondary-fixed text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">emoji_events</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Sports Competitions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Inter-school varsity leagues in football, swimming, basketball, and athletics.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow hover:-translate-y-1 transition-all duration-300">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">rocket_launch</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Science Exhibitions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Annual STEM fairs, robotics challenges, and environmental innovation showcases.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow hover:-translate-y-1 transition-all duration-300">
+<div class="w-11 h-11 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">palette</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Art &amp; Creativity</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Theater productions, choir, digital media studios, and annual gallery nights.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow hover:-translate-y-1 transition-all duration-300">
+<div class="w-11 h-11 rounded-lg bg-secondary-fixed text-secondary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">festival</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Cultural Events</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">International Day celebrations honoring our 40+ nationalities and traditions.</p>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow hover:-translate-y-1 transition-all duration-300">
+<div class="w-11 h-11 rounded-lg bg-primary-fixed text-primary flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">explore</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Educational Trips</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Model UN conferences, museum expeditions, and global leadership camps.</p>
+</div>
+</div>
+</section>
+<!-- 7. Admission Section -->
+<section class="py-16 lg:py-24 bg-primary-container text-on-primary" id="admissions">
+<div class="max-w-7xl mx-auto px-6 md:px-12 grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<div class="lg:col-span-5">
+<span class="inline-block px-3.5 py-1 rounded-full bg-surface-container-lowest/20 text-on-primary font-label-sm text-label-sm mb-4">Admissions 2025–2026</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary mb-5">
+            Begin Your Journey With Us
+          </h2>
+<p class="font-body-md text-body-md text-primary-fixed mb-8">
+            We welcome applications year-round. Our admissions team guides every family through campus tours, student assessments, and enrollment.
+          </p>
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-xl p-6 border border-surface-container-lowest/20 mb-6">
+<h3 class="font-title-lg text-title-lg text-on-primary mb-4">Admission Requirements</h3>
+<ul class="space-y-3 font-body-md text-body-md text-primary-fixed">
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-lg">check_circle</span>
+<span>Completed online application form</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-lg">check_circle</span>
+<span>Previous 2 years of academic transcripts</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-lg">check_circle</span>
+<span>Passport / Birth Certificate copy</span>
+</li>
+<li class="flex items-center gap-3">
+<span class="material-symbols-outlined text-secondary-container text-lg">check_circle</span>
+<span>Student placement interview &amp; assessment</span>
+</li>
+</ul>
+</div>
+<div class="bg-surface-container-lowest/10 backdrop-blur-md rounded-xl p-6 border border-surface-container-lowest/20 mb-8">
+<h3 class="font-title-lg text-title-lg text-on-primary mb-2">Tuition &amp; Fee Summary</h3>
+<p class="font-body-md text-body-md text-primary-fixed">
+              Annual tuition ranges from $12,500 (Preschool) to $19,800 (Higher Secondary), inclusive of digital resources and lab fees. Sibling discounts available.
+            </p>
+</div>
+<a class="inline-flex items-center gap-2 px-6 py-3 rounded-lg bg-surface-container-lowest text-primary font-label-lg text-label-lg hover:bg-primary-fixed transition-colors" href="#contact">
+<span class="material-symbols-outlined text-lg">support_agent</span>
+<span>Admission Inquiry</span>
+</a>
+</div>
+<!-- Online Admission Application Form -->
+<div class="lg:col-span-7 bg-surface-container-lowest text-on-surface rounded-xl p-8 md:p-10 ambient-shadow">
+<h3 class="font-headline-sm text-headline-sm text-primary mb-2">Online Admission Application</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Submit your initial application and our admissions officer will contact you within 24 hours.</p>
+<form class="space-y-5" id="admission-form">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5">Student Full Name</label>
+<input class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="e.g., Maya Lin" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5">Grade Level Applying For</label>
+<select class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" required="">
+<option value="">Select Grade Level</option>
+<option>Preschool (Ages 3–5)</option>
+<option>Primary School (Grades 1–5)</option>
+<option>Middle School (Grades 6–8)</option>
+<option>Secondary School (Grades 9–10)</option>
+<option>Higher Secondary (Grades 11–12)</option>
+</select>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-5">
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5">Parent / Guardian Email</label>
+<input class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="parent@example.com" required="" type="email"/>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5">Phone Number</label>
+<input class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="+1 (555) 234-5678" required="" type="tel"/>
+</div>
+</div>
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-1.5">Additional Notes (Optional)</label>
+<textarea class="w-full rounded-lg border-outline-variant bg-surface-container-lowest px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="Tell us about your child's interests or preferred start term..." rows="3"></textarea>
+</div>
+<button class="w-full py-3.5 rounded-lg bg-on-tertiary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all active:scale-95" type="submit">
+              Submit Application
+            </button>
+<p class="hidden text-center font-label-lg text-label-lg text-secondary pt-2" id="admission-feedback">
+              Thank you! Your application has been received. Our admissions team will reach out shortly.
+            </p>
+</form>
+</div>
+</div>
+</section>
+<!-- 8. Latest News & Events -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 md:px-12" id="news">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
+<div>
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">Campus Updates</span>
+<h2 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary">
+            Latest News &amp; Events
+          </h2>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+<article class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">Announcement</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">New AI &amp; Robotics Wing Opening</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Our expanded STEM innovation center opens this Fall with 3D fabrication and AI labs.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">May 12, 2025</span>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm mb-4">Upcoming Event</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Global Cultures Festival</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Join families for international cuisine, music, and student performances on campus.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">June 04, 2025</span>
+</article>
+<article class="bg-surface-container-lowest rounded-xl p-6 ambient-shadow ambient-shadow-hover transition-all duration-300 flex flex-col justify-between">
+<div>
+<span class="inline-block px-3 py-1 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm mb-4">Achievement</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-2">Regional Robotics Champions</h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">Our Grade 10 robotics team secured 1st place at the International STEM Olympiad.</p>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant">April 28, 2025</span>
+</article>
+<div class="bg-primary-container text-on-primary rounded-xl p-6 ambient-shadow flex flex-col justify-between">
+<div>
+<div class="flex items-center gap-2 text-secondary-container mb-3">
+<span class="material-symbols-outlined">calendar_month</span>
+<span class="font-label-sm text-label-sm">Academic Calendar</span>
+</div>
+<h3 class="font-title-lg text-title-lg text-on-primary mb-3">2025–2026 Key Dates</h3>
+<ul class="space-y-2 font-body-md text-body-md text-primary-fixed">
+<li>• Aug 18: Orientation Day</li>
+<li>• Aug 21: Fall Term Begins</li>
+<li>• Oct 13: Mid-Term Break</li>
+</ul>
+</div>
+<a class="mt-6 inline-flex items-center gap-1 font-label-lg text-label-lg text-secondary-container hover:underline" href="#admissions">
+<span>Download Full Calendar</span>
+<span class="material-symbols-outlined text-sm">download</span>
+</a>
+</div>
+</div>
+</section>
+<!-- 9. Parent & Student Portal -->
+<section class="py-16 lg:py-24 bg-surface-container-low" id="portal">
+<div class="max-w-7xl mx-auto px-6 md:px-12">
+<div class="bg-surface-container-lowest rounded-xl p-8 md:p-12 ambient-shadow">
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6 mb-10 pb-8 border-b border-surface-container">
+<div>
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-3">Digital Ecosystem</span>
+<h2 class="font-headline-md text-headline-md text-primary">Parent &amp; Student Portal</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Real-time academic tracking, attendance, and seamless school communication.</p>
+</div>
+<div class="inline-flex p-1.5 rounded-xl bg-surface-container-low">
+<button class="px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg transition-all" id="tab-parent">Parent Login</button>
+<button class="px-5 py-2.5 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-all" id="tab-student">Student Login</button>
+</div>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="p-6 rounded-xl bg-surface-container-low border border-surface-container">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-secondary">fact_check</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">99.2%</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Online Attendance</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Instant daily check-in alerts and term attendance logs.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-surface-container">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary">grading</span>
+<span class="px-2.5 py-0.5 rounded-full bg-primary-fixed text-primary font-label-sm text-label-sm">Term 2</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Examination Results</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Detailed report cards, GPA analytics, and teacher feedback.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-surface-container">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-on-tertiary-container">assignment</span>
+<span class="px-2.5 py-0.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm">3 Due</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Homework Updates</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Daily assignments, project rubrics, and submission status.</p>
+</div>
+<div class="p-6 rounded-xl bg-surface-container-low border border-surface-container">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-secondary">payments</span>
+<span class="px-2.5 py-0.5 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm">Paid</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Fee Payment Info</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Secure online tuition invoices, receipts, and payment plans.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Contact Section -->
+<section class="py-16 lg:py-24 max-w-7xl mx-auto px-6 md:px-12" id="contact">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Contact Form -->
+<div class="lg:col-span-6 bg-surface-container-lowest rounded-xl p-8 ambient-shadow">
+<span class="inline-block px-3.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-sm text-label-sm mb-4">Get in Touch</span>
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Contact Us</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">Have questions about admissions, campus tours, or programs? Send us a message.</p>
+<form class="space-y-4">
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<input class="w-full rounded-lg border-outline-variant px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="Your Name" type="text"/>
+<input class="w-full rounded-lg border-outline-variant px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="Email Address" type="email"/>
+</div>
+<input class="w-full rounded-lg border-outline-variant px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="Subject" type="text"/>
+<textarea class="w-full rounded-lg border-outline-variant px-4 py-2.5 text-body-md focus:border-secondary focus:ring-2 focus:ring-secondary/30" placeholder="Your Message..." rows="4"></textarea>
+<button class="w-full py-3 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors" type="button">
+              Send Message
+            </button>
+</form>
+</div>
+<!-- Location, Map & Direct Channels -->
+<div class="lg:col-span-6 flex flex-col justify-between gap-6">
+<div class="bg-surface-container-lowest rounded-xl overflow-hidden ambient-shadow">
+<div class="h-56 relative">
+<img class="w-full h-full object-cover" data-alt="A clean, modern architectural map view of an international school campus surrounded by green avenues and city blocks in Geneva, Switzerland. Crisp light-mode map aesthetic with royal blue and sky blue location pin highlights." data-location="Geneva, Switzerland" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPCp2fALpcA-cBfY4v2b-i88s3hiXarsEVYLZoUo7Ic48pY2JiyIbJ59UkiS15s6zCThtjxqBZRAYYtpJNGw3GArR8rgMBWIT6yaPjyC1kWXiwI2J6kwDD5_FU49AssZXEgL0TAigGPZGZD1uWOf-O9UKCn6Do21e7NWnfHlM44Gk34WAE3L1LtC2nSZ1JWw4fXV_GS-oo0jTKiCFI9AKHy_0ARlXShPXd_WKdIp0"/>
+</div>
+<div class="p-6 grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">location_on</span>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Campus Location</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">450 Innovation Avenue, International District</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-secondary">call</span>
+<div>
+<h3 class="font-title-md text-title-md text-primary">Phone &amp; Email</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+1 (800) 555-0199<br/>admissions@fgschool.edu</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex flex-wrap items-center justify-between gap-4 bg-surface-container-lowest rounded-xl p-6 ambient-shadow">
+<a class="inline-flex items-center gap-2.5 px-6 py-3 rounded-lg bg-on-tertiary-container text-on-primary font-label-lg text-label-lg shadow-sm hover:opacity-95 transition-all" href="https://wa.me/18005550199" rel="noopener" target="_blank">
+<span class="material-symbols-outlined">chat</span>
+<span>WhatsApp Admissions</span>
+</a>
+<div class="flex items-center gap-3">
+<a aria-label="LinkedIn" class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">share</span>
+</a>
+<a aria-label="Instagram" class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">photo_camera</span>
+</a>
+<a aria-label="YouTube" class="w-10 h-10 rounded-lg bg-surface-container-low text-primary flex items-center justify-center hover:bg-primary-fixed transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">play_circle</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low dark:bg-inverse-surface">
+<div class="w-full max-w-7xl mx-auto px-6 md:px-12 py-12">
+<div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-8 pb-8 border-b border-outline-variant/40">
+<div class="flex items-center gap-3">
+<div class="w-9 h-9 rounded-lg bg-primary-container text-on-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-lg">school</span>
+</div>
+<span class="font-title-lg text-title-lg font-bold text-primary dark:text-inverse-primary">Future Generation School</span>
+</div>
+<nav class="flex flex-wrap gap-6">
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#about">About Us</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#academics">Academics</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#admissions">Admissions</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#portal">Parent Portal</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#contact">Privacy Policy</a>
+<a class="font-body-md text-body-md text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#contact">Contact</a>
+</nav>
+</div>
+<div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-label-sm text-label-sm text-on-surface-variant">© 2025 Future Generation School. All rights reserved.</p>
+<p class="font-label-sm text-label-sm text-on-surface-variant">IB World School • STEM Accredited</p>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Portal Tab Switcher
+    const tabParent = document.getElementById('tab-parent');
+    const tabStudent = document.getElementById('tab-student');
+    tabParent.addEventListener('click', () => {
+      tabParent.className = 'px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg transition-all';
+      tabStudent.className = 'px-5 py-2.5 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-all';
+    });
+    tabStudent.addEventListener('click', () => {
+      tabStudent.className = 'px-5 py-2.5 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg transition-all';
+      tabParent.className = 'px-5 py-2.5 rounded-lg text-on-surface-variant font-label-lg text-label-lg hover:text-primary transition-all';
+    });
+
+    // Admission Form Feedback
+    const admissionForm = document.getElementById('admission-form');
+    const admissionFeedback = document.getElementById('admission-feedback');
+    admissionForm.addEventListener('submit', (e) => {
+      e.preventDefault();
+      admissionFeedback.classList.remove('hidden');
+      admissionForm.reset();
+    });
+  </script>
+</body></html>
